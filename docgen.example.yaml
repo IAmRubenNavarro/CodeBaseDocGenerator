@@ -1,0 +1,40 @@
+# DocGen Configuration File
+
+# Output format: markdown | html | json
+output_format: markdown
+
+# File patterns to include (glob patterns)
+include_patterns:
+  - "*.cs"
+  - "*.py"
+  - "*.js"
+  - "*.ts"
+
+# File patterns to exclude
+exclude_patterns:
+  - "*Test*.cs"
+  - "*.spec.js"
+  - "*.test.ts"
+  - "*.Designer.cs"
+  - "*.g.cs"
+
+# Directories to ignore
+ignore_dirs:
+  - node_modules
+  - bin
+  - obj
+  - .git
+  - __pycache__
+  - packages
+  - TestResults
+
+# Documentation options
+documentation:
+  generate_readme: true
+  generate_api_docs: true
+  generate_diagrams: true
+
+# Claude API settings
+claude:
+  model: claude-sonnet-4-20250514
+  max_tokens: 4096
